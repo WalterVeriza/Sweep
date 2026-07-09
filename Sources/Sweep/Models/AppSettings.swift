@@ -146,8 +146,7 @@ final class AppSettings: ObservableObject {
         moduleMinSizeMB = defaults.object(forKey: Key.moduleMinMB) as? Int ?? 100
         moduleScanRoots = defaults.string(forKey: Key.moduleRoots)
             ?? "~\n~/Documents\n~/Desktop\n~/dev\n~/Developer\n~/projects"
-        // Leave empty until you publish a GitHub repo — then set e.g. "you/sweep"
-        updateSource = defaults.string(forKey: Key.updateSource) ?? ""
+        updateSource = defaults.string(forKey: Key.updateSource) ?? "WalterVeriza/Sweep"
         autoCheckUpdates = defaults.object(forKey: Key.autoCheckUpdates) as? Bool ?? true
         totalFreedLifetime = defaults.object(forKey: Key.totalFreedLifetime) as? Int64 ?? 0
 

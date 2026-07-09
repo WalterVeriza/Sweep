@@ -1,0 +1,29 @@
+# Swift / SPM
+.build/
+.swiftpm/
+Package.resolved
+
+# App build output
+dist/
+*.app
+*.dmg
+*.zip
+
+# Xcode / macOS
+DerivedData/
+*.xcuserdata
+xcuserdata/
+.DS_Store
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Secrets / local
+.env
+.env.*
+*.pem
+*.p12

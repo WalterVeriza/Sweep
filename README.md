@@ -4,7 +4,7 @@
 
 [![Platform](https://img.shields.io/badge/platform-macOS%2013%2B-black?logo=apple)](https://github.com/WalterVeriza/Sweep)
 [![Swift](https://img.shields.io/badge/Swift-5.9-orange?logo=swift)](https://www.swift.org)
-[![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-lightgrey)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Language](https://img.shields.io/badge/UI-FR%20%7C%20EN-blue)](https://github.com/WalterVeriza/Sweep)
 
 > Created by **[Walter Veriza](https://github.com/WalterVeriza)** · © 2026
@@ -165,13 +165,17 @@ Sweep origin marker (in binary):
 
 ## License
 
-© 2026 Walter Veriza. All rights reserved. See [LICENSE](./LICENSE).
+Released under the [MIT License](./LICENSE).
+
+Copyright (c) 2026 [Walter Veriza](https://github.com/WalterVeriza).
+
+You are free to use, modify, and distribute this software, provided the copyright notice and permission notice are included.
 
 ---
 
 ## Contributing
 
-Issues and pull requests are welcome. Please keep the author credit and safety defaults (especially pnpm protection) intact.
+Issues and pull requests are welcome. Please keep author credit and safety defaults (especially pnpm protection) intact.
 
 ```bash
 # Dev loop

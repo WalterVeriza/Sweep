@@ -2,6 +2,8 @@ import Foundation
 
 /// Creator identity embedded in Sweep.
 ///
+/// Creator credit (MIT does not remove authorship — it allows reuse with notice).
+///
 /// Honesty note: anyone with the source *can* edit this. There is no DRM without
 /// a secret you hold (e.g. Apple signing). What this does:
 /// 1. Multiple layers (UI, binary strings, Info.plist, export, about)
